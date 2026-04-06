@@ -1,0 +1,7 @@
+Account: 272 | Name: Ana Ursu | Type: Salary | Money: $1200
+ Opened: 12/3/2019 | Last day access:10/10/2022
+Account: 191 | Name: Denis Lungu | Type: Salary | Money: $1900
+ Opened: 28/3/2004 | Last day access:17/6/2022
+Descending sorting of duration time:
+Client: Denis Lungu | Duration: 22 years, 0 months, 8 days
+Client: Ana Ursu | Duration: 7 years, 0 months, 24 days
